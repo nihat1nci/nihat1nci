@@ -1,10 +1,7 @@
-### 👋 Hey, I'm Nihat.
-
 [![GitHub](https://img.shields.io/badge/GitHub-nihat1nci-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/nihat1nci)
 ![Views](https://komarev.com/ghpvc/?username=nihat1nci&label=Views&color=0e75b6&style=flat-square)
 ![Followers](https://img.shields.io/github/followers/nihat1nci?color=ff69b4&style=flat-square&label=Followers)
 ![Stars](https://img.shields.io/github/stars/nihat1nci?style=flat-square&color=C9A65C&label=Stars)
-![Location](https://img.shields.io/badge/Istanbul-Türkiye-E30A17?style=flat-square)
 ![PhD](https://img.shields.io/badge/PhD-Computer%20Engineering-4B6584?style=flat-square)
 
 Somewhere between curiosity and ambition, I found myself building things I once barely understood.
