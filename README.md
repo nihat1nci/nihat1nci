@@ -20,7 +20,7 @@ Beyond artificial intelligence, I have a deep appreciation for games, storytelli
 
 ### 🚧 Building
 
-- **[Nisaba AI](https://github.com/nihat1nci/nisaba)** <a href="https://github.com/nihat1nci/nisaba"><img src="https://img.shields.io/github/stars/nihat1nci/nisaba?style=social" alt="GitHub stars" height="16"></a> — A local-first developer tool for intelligent code review, context optimization and verification.
+- **[Nisaba AI](https://github.com/nihat1nci/nisaba-go)** <a href="https://github.com/nihat1nci/nisaba-go"><img src="https://img.shields.io/github/stars/nihat1nci/nisaba-go?style=social" alt="GitHub stars" height="16"></a> — Universal Agent Maestro. Plan reviews, verify changes and keep project memory local across Codex, Claude Code and Gemini CLI.
 
 - **Nisaba Evolution Engine (NEE)** — Exploring intelligent agent orchestration, adaptive memory, token efficiency and resource-aware AI systems. `In Development`
 
